@@ -18,5 +18,4 @@ while num > 0:
     reversed_num = (reversed_num * 10) + last_digit
     num = num // 10
 
-
 print("Число справа налево:", reversed_num)
