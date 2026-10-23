@@ -15,5 +15,4 @@ is_even = (number % 2 == 0)
 is_two_digit = (10 <= number <= 99)
 
 result = is_even and is_two_digit
-
 print(f"Результат проверки: {result}")
